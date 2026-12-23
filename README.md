@@ -4,7 +4,7 @@
 
 ## Ce que je fais
 - Assistants **RAG locaux** (LlamaIndex, ChromaDB, Ollama, Streamlit)
-- **MLOps** : suivi d'expériences, déploiement, travail en équipe
+- **MLOps** : suivi d'expériences, déploiement
 - Analyse de données avec **Python** et **R**
 
 ## Projets à voir

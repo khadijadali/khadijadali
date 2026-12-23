@@ -1,16 +1,17 @@
-## Hi there 👋
+# Bonjour, je suis Khadija 👋
 
-<!--
-**khadijadali/khadijadali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiante ingénieure en **Data Science & Intelligence Artificielle** (Tek-up), à la recherche d'un **stage PFE**.
 
-Here are some ideas to get you started:
+## Ce que je fais
+- Assistants **RAG locaux** (LlamaIndex, ChromaDB, Ollama, Streamlit)
+- **MLOps** : suivi d'expériences, déploiement, travail en équipe
+- Analyse de données avec **Python** et **R**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projets à voir
+- [rag-academique](https://github.com/khadijadali/rag-academique) : assistant de conseil académique qui répond avec le document et la page cités
+- [mlops-project-2026-groupe-tmp](https://github.com/khadijadali/mlops-project-2026-groupe-tmp) : projet MLOps en groupe
+- [BoxOffice-Intelligence-](https://github.com/khadijadali/BoxOffice-Intelligence-) : analyse de données (Jupyter)
+- [projet-bank-marketing](https://github.com/khadijadali/projet-bank-marketing) : analyse multivariée en R
+
+## Me contacter
+
